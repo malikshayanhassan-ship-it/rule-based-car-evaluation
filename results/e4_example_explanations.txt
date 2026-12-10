@@ -1,0 +1,17 @@
+Facts: buying=low, maint=med, doors=4, persons=4, lug_boot=big, safety=high
+  step 1: P1: IF buying = low AND maint in {low, med} THEN price = low
+  step 2: C2: IF persons in {4, more} AND lug_boot = big THEN comfort = high
+  step 3: T3: IF safety = high AND comfort = high THEN tech = excellent
+  step 4: K3: IF tech = excellent AND price in {low, medium} THEN car = vgood
+Conclusion: car = vgood
+
+Facts: buying=vhigh, maint=vhigh, doors=4, persons=more, lug_boot=big, safety=high
+  step 1: P11: IF buying = vhigh AND maint in {high, vhigh} THEN price = very_high
+  step 2: K2: IF price = very_high THEN car = unacc  [salience 100] (price knock-out)
+Conclusion: car = unacc
+
+Facts: buying=med, maint=med, doors=2, persons=more, lug_boot=small, safety=high
+  step 1: C7: IF doors = 2 AND persons = more AND lug_boot = small THEN comfort = unacceptable (exception to C4)
+  step 2: T2: IF comfort = unacceptable THEN tech = unacceptable  [salience 100] (uncomfortable)
+  step 3: K1: IF tech = unacceptable THEN car = unacc  [salience 100] (technical knock-out)
+Conclusion: car = unacc

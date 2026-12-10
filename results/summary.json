@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "n": 1728,
+    "class_counts": {
+      "unacc": 1210,
+      "acc": 384,
+      "good": 69,
+      "vgood": 65
+    }
+  },
+  "kb_verification": {
+    "inputs_checked": 1728,
+    "incomplete_inputs": 0,
+    "ambiguous_inputs": 0,
+    "unused_rules": []
+  },
+  "es_mean_rules_fired_per_decision": 3.050925925925926,
+  "prism_full_data_complexity": {
+    "n_rules": 247,
+    "n_conditions": 1349,
+    "mean_rule_length": 5.461538461538462
+  },
+  "prism_error_sources": {
+    "uncovered_test_instances": 118,
+    "errors_on_uncovered": 116,
+    "errors_on_covered": 49,
+    "share_of_errors_uncovered": 0.703030303030303,
+    "prism_accuracy_on_covered": 0.9695652173913043,
+    "prism_accuracy_on_uncovered": 0.016949152542372836,
+    "expert_accuracy_on_uncovered": 0.635593220338983
+  },
+  "runtime_seconds": 298.5
+}

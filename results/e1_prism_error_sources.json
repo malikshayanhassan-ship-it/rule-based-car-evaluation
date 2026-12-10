@@ -1,0 +1,9 @@
+{
+  "uncovered_test_instances": 118,
+  "errors_on_uncovered": 116,
+  "errors_on_covered": 49,
+  "share_of_errors_uncovered": 0.703030303030303,
+  "prism_accuracy_on_covered": 0.9695652173913043,
+  "prism_accuracy_on_uncovered": 0.016949152542372836,
+  "expert_accuracy_on_uncovered": 0.635593220338983
+}

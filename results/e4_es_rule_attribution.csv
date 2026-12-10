@@ -1,0 +1,9 @@
+rule,name,fired,errors,precision
+K1: IF tech = unacceptable THEN car = unacc  [salience 100],K1,992,0,1.0
+K2: IF price = very_high THEN car = unacc  [salience 100],K2,138,0,1.0
+"K3: IF tech = excellent AND price in {low, medium} THEN car = vgood",K3,70,35,0.5
+"K4: IF tech = good AND price in {low, medium} THEN car = good",K4,150,123,0.18000000000000005
+"K5: IF tech in {excellent, good} AND price = high THEN car = acc",K5,66,0,1.0
+"K6: IF tech = acceptable AND price in {high, low, medium} THEN car = acc",K6,208,58,0.7211538461538461
+K7: IF tech = poor AND price = low THEN car = acc,K7,24,0,1.0
+"K8: IF tech = poor AND price in {high, medium} THEN car = unacc",K8,80,16,0.8

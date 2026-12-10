@@ -1,0 +1,4 @@
+IF buying = vhigh THEN class = unacc
+IF buying = high THEN class = unacc
+IF buying = med THEN class = unacc
+IF buying = low THEN class = unacc

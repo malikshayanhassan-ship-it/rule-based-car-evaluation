@@ -1,0 +1,56 @@
+{
+  "PRISM vs Expert system": {
+    "corrected_t_accuracy": {
+      "mean_diff": 0.039997672607815865,
+      "t": 4.499599603925495,
+      "p_value": 1.8578063028383874e-05
+    },
+    "corrected_t_macro_f1": {
+      "mean_diff": 0.15548526112651997,
+      "t": 6.299807268504235,
+      "p_value": 8.272878183747519e-09
+    },
+    "mcnemar_repeat0": {
+      "b": 162,
+      "c": 95,
+      "statistic": 16.94941634241245,
+      "p_value": 3.838912044100955e-05
+    }
+  },
+  "Hybrid vs PRISM": {
+    "corrected_t_accuracy": {
+      "mean_diff": 0.041838714574716336,
+      "t": 8.756109360181176,
+      "p_value": 5.6124449460442957e-14
+    },
+    "corrected_t_macro_f1": {
+      "mean_diff": 0.015619588820412532,
+      "t": 1.7862120977578422,
+      "p_value": 0.0771262525044232
+    },
+    "mcnemar_repeat0": {
+      "b": 75,
+      "c": 2,
+      "statistic": 67.32467532467533,
+      "p_value": 2.302811113836351e-16
+    }
+  },
+  "Hybrid vs Expert system": {
+    "corrected_t_accuracy": {
+      "mean_diff": 0.08183638718253221,
+      "t": 10.277992413508906,
+      "p_value": 2.7094440832298682e-17
+    },
+    "corrected_t_macro_f1": {
+      "mean_diff": 0.17110484994693245,
+      "t": 7.620541039401256,
+      "p_value": 1.5452713237561662e-11
+    },
+    "mcnemar_repeat0": {
+      "b": 160,
+      "c": 20,
+      "statistic": 107.33888888888889,
+      "p_value": 3.751993712655301e-25
+    }
+  }
+}

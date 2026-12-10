@@ -1,0 +1,34 @@
+P1: IF buying = low AND maint in {low, med} THEN price = low
+P2: IF buying = med AND maint = low THEN price = low
+P3: IF buying = low AND maint in {high, vhigh} THEN price = medium
+P4: IF buying = med AND maint in {high, med} THEN price = medium
+P5: IF buying = high AND maint in {low, med} THEN price = medium
+P6: IF buying = vhigh AND maint = low THEN price = medium
+P7: IF buying = med AND maint = vhigh THEN price = high
+P8: IF buying = high AND maint = high THEN price = high
+P9: IF buying = vhigh AND maint = med THEN price = high
+P10: IF buying = high AND maint = vhigh THEN price = very_high
+P11: IF buying = vhigh AND maint in {high, vhigh} THEN price = very_high
+C1: IF persons = 2 THEN comfort = unacceptable  [salience 100]
+C2: IF persons in {4, more} AND lug_boot = big THEN comfort = high
+C3: IF persons in {4, more} AND lug_boot = med THEN comfort = medium
+C4: IF persons in {4, more} AND lug_boot = small THEN comfort = low
+C5: IF doors = 2 AND persons = more AND lug_boot = big THEN comfort = medium
+C6: IF doors = 2 AND persons = more AND lug_boot = med THEN comfort = low
+C7: IF doors = 2 AND persons = more AND lug_boot = small THEN comfort = unacceptable
+T1: IF safety = low THEN tech = unacceptable  [salience 100]
+T2: IF comfort = unacceptable THEN tech = unacceptable  [salience 100]
+T3: IF safety = high AND comfort = high THEN tech = excellent
+T4: IF safety = high AND comfort = medium THEN tech = good
+T5: IF safety = med AND comfort = high THEN tech = good
+T6: IF safety = high AND comfort = low THEN tech = acceptable
+T7: IF safety = med AND comfort = medium THEN tech = acceptable
+T8: IF safety = med AND comfort = low THEN tech = poor
+K1: IF tech = unacceptable THEN car = unacc  [salience 100]
+K2: IF price = very_high THEN car = unacc  [salience 100]
+K3: IF tech = excellent AND price in {low, medium} THEN car = vgood
+K4: IF tech = good AND price in {low, medium} THEN car = good
+K5: IF tech in {excellent, good} AND price = high THEN car = acc
+K6: IF tech = acceptable AND price in {high, low, medium} THEN car = acc
+K7: IF tech = poor AND price = low THEN car = acc
+K8: IF tech = poor AND price in {high, medium} THEN car = unacc
