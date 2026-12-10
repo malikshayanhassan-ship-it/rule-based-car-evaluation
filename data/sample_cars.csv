@@ -1,0 +1,7 @@
+buying,maint,doors,persons,lug_boot,safety,class
+low,med,4,4,big,high,vgood
+vhigh,vhigh,4,more,big,high,unacc
+med,med,2,more,small,high,unacc
+high,low,3,4,med,med,unacc
+low,low,5more,more,med,high,vgood
+med,low,4,4,small,high,good
