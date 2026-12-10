@@ -1,6 +1,7 @@
 # Knowledge Engineering vs Rule Induction on the UCI Car Evaluation Dataset
 
-**GitHub:** https://github.com/malikshayanhassan-ship-it/rule-based-car-evaluation
+**GitHub:** https://github.com/malikshayanhassan-ship-it/rule-based-car-evaluation  
+**Kaggle notebook:** https://www.kaggle.com/code/shayanhassanjr/rule-based-ai-expert-system-vs-prism-on-car-data
 
 Code, data and experiment outputs for the CPU5006-20 Artificial Intelligence
 assessment **SA1 – Rule-Based AI Scientific Research Paper**.
@@ -35,7 +36,7 @@ available, and once 10 % or more of the training labels are corrupted.
 
 ## Kaggle notebook
 
-**Kaggle:** https://www.kaggle.com/code/[your-username]/[notebook-name]
+**Kaggle:** https://www.kaggle.com/code/shayanhassanjr/rule-based-ai-expert-system-vs-prism-on-car-data
 
 `kaggle_rule_based_car_evaluation.ipynb` contains all of the code. It runs the unit tests and
 experiments E1–E4, and shows every table and figure inline. On Kaggle, open it and press
